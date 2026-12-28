@@ -12,6 +12,6 @@ if (caja && (CONTACTO.correo || CONTACTO.whatsapp)) {
     caja.append(a);
   };
   caja.className = 'botones';
-  if (CONTACTO.correo) boton('Escribir un correo', 'mailto:' + CONTACTO.correo + '?subject=' + encodeURIComponent('Reunión de 20 minutos'), 'boton');
+  if (CONTACTO.correo) boton('Escribir a ' + CONTACTO.correo, 'mailto:' + CONTACTO.correo + '?subject=' + encodeURIComponent('Reunión de 20 minutos'), 'boton');
   if (CONTACTO.whatsapp) boton('Escribir por WhatsApp', 'https://wa.me/' + CONTACTO.whatsapp, CONTACTO.correo ? 'boton borde' : 'boton');
 }
