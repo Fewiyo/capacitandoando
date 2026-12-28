@@ -1,6 +1,6 @@
 // Completar cuando esté definido. Mientras estén vacíos, la página dice que el contacto viene pronto.
 const CONTACTO = {
-  correo: '',
+  correo: 'contacto@capacitandoando.cl',
   whatsapp: '' // solo números, con 56 adelante
 };
 const caja = document.getElementById('datos-contacto');
